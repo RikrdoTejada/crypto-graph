@@ -79,7 +79,7 @@ pip install -r requirements.txt
 ### Ejecución Básica
 
 ```python
-python crypto_graph_analysis.py
+python crypto_graph.py
 ```
 
 ### Uso Avanzado
@@ -115,7 +115,7 @@ communities = nx.community.label_propagation_communities(G)
 ```
 crypto-graph-analysis/
 │
-├── 📄 crypto_graph_analysis.py    # Script principal
+├── 📄 crypto_graph.py              # Script principal
 ├── 📄 requirements.txt             # Dependencias del proyecto
 ├── 📄 README.md                    # Este archivo
 │

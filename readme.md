@@ -132,11 +132,7 @@ crypto-graph-analysis/
 │   └── degree_distribution.png
 ```
 
-## 📊 Resultados y Visualizaciones
-
-### Visualización Interactiva del Grafo
-![Network Visualization](docs/images/network_preview.png)
-*Vista del grafo con nodos coloreados por tipo (crypto, exchange, blockchain)*
+## 📊 Resultados 
 
 ### Distribución de Grados
 El grafo exhibe una distribución de ley de potencias, característica de redes del mundo real:
@@ -211,7 +207,7 @@ Las contribuciones son bienvenidas! Por favor sigue estos pasos:
 
 ## 👥 Autores
 
-- **Ricardo Martin Tejada Ramirez** - *Desarrollo inicial* - [GitHub](https://github.com/ricardo-tejada)
+- **Ricardo Martin Tejada Ramirez** - *Desarrollo inicial* - [GitHub](https://github.com/RikrdoTejada)
 
 ## 🙏 Agradecimientos
 
@@ -220,11 +216,6 @@ Las contribuciones son bienvenidas! Por favor sigue estos pasos:
 - CoinMarketCap y CoinGecko por proporcionar APIs públicas
 - Comunidad de NetworkX por la excelente documentación
 
-## 📞 Contacto
-
-Ricardo Tejada - U202113697@upc.edu.pe
-
-Link del Proyecto: [https://github.com/tu-usuario/crypto-graph-analysis](https://github.com/tu-usuario/crypto-graph-analysis)
 
 ## 📚 Referencias
 

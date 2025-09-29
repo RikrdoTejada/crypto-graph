@@ -8,7 +8,7 @@
 
 ## 📖 Descripción
 
-Este proyecto implementa un análisis comprehensivo del mercado de criptomonedas utilizando Teoría de Grafos y técnicas de Machine Learning. El sistema modela las complejas relaciones entre más de 1,100 criptomonedas, exchanges y blockchains, permitiendo identificar patrones, comunidades y oportunidades de inversión.
+Este proyecto implementa un análisis comprehensivo del mercado de criptomonedas utilizando Teoría de Grafos. El sistema modela las complejas relaciones entre más de 1,100 criptomonedas, exchanges y blockchains, permitiendo identificar patrones, comunidades y oportunidades de inversión.
 
 ### 🎯 Objetivos
 
@@ -35,7 +35,6 @@ Este proyecto implementa un análisis comprehensivo del mercado de criptomonedas
 
 ### 📈 Métricas y Análisis
 - Análisis de centralidad (degree, betweenness, closeness)
-- Detección de comunidades con algoritmo de Louvain
 - PageRank para identificar nodos influyentes
 - Correlación de precios entre proyectos
 - Detección de oportunidades de arbitraje
@@ -48,7 +47,6 @@ Este proyecto implementa un análisis comprehensivo del mercado de criptomonedas
 - **NumPy** - Operaciones numéricas
 - **Plotly** - Visualizaciones interactivas
 - **Requests** - Consumo de APIs
-- **BeautifulSoup4** - Web scraping (opcional)
 
 ## 📦 Instalación
 
@@ -61,8 +59,8 @@ Este proyecto implementa un análisis comprehensivo del mercado de criptomonedas
 
 1. **Clonar el repositorio**
 ```bash
-git clone https://github.com/tu-usuario/crypto-graph-analysis.git
-cd crypto-graph-analysis
+git clone https://github.com/RikrdoTejada/crypto-graph.git
+cd crypto-graph
 ```
 
 2. **Crear entorno virtual (recomendado)**
@@ -120,12 +118,6 @@ crypto-graph-analysis/
 ├── 📄 crypto_graph_analysis.py    # Script principal
 ├── 📄 requirements.txt             # Dependencias del proyecto
 ├── 📄 README.md                    # Este archivo
-├── 📄 LICENSE                      # Licencia MIT
-│
-├── 📂 data/                        # Datos crudos y procesados
-│   ├── raw/                        # Datos originales de APIs
-│   ├── processed/                  # Datos limpios y transformados
-│   └── graphs/                     # Archivos de grafos exportados
 │
 ├── 📂 output/                      # Resultados del análisis
 │   ├── crypto_network.gexf         # Grafo en formato GEXF
@@ -138,14 +130,6 @@ crypto-graph-analysis/
 │   ├── crypto_network_interactive.html
 │   ├── category_analysis.html
 │   └── degree_distribution.png
-│
-├── 📂 notebooks/                   # Jupyter notebooks (opcional)
-│   ├── exploratory_analysis.ipynb
-│   └── ml_experiments.ipynb
-│
-└── 📂 docs/                        # Documentación adicional
-    ├── PC2_Informe.pdf
-    └── api_documentation.md
 ```
 
 ## 📊 Resultados y Visualizaciones
@@ -224,10 +208,6 @@ Las contribuciones son bienvenidas! Por favor sigue estos pasos:
 - Sigue el estilo de código PEP 8
 - Añade tests para nuevas funcionalidades
 - Actualiza la documentación según sea necesario
-
-## 📝 Licencia
-
-Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para detalles.
 
 ## 👥 Autores
 
